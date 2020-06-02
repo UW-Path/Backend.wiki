@@ -1,1 +1,0 @@
-Developer contains wiki information for developers.
