@@ -1,5 +1,6 @@
 ### Python
-pip install all of `requirements.txt`. Project is built with Python 3.8.
+pip install all of `requirements.txt`. Project is built with Python 3.8. 
+You can run "pip install -r requirements.txt" on the top level of the repo.
 
 ### Django
 Make sure local database is setup under `django_projects/settings.py` under var `DATABASES` (Verify localhost, port, username password is correct to the DB you want to work with)
